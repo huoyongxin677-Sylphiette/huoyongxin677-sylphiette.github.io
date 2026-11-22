@@ -1,7 +1,7 @@
 {
   "v": 1,
   "app": "值班排班簿",
-  "updatedAt": "2026-11-15T07:53:05.755Z",
+  "updatedAt": "2026-11-22T07:57:38.240Z",
   "groupA": [
     "陈心园",
     "范梓涵",
@@ -24,7 +24,7 @@
     "韩钰婷",
     "魏子欣",
     "文婧茹",
-    "古远腾",
+    "古远滕",
     "李菲杨",
     "谢晴晴",
     "周涵意",
@@ -359,8 +359,60 @@
         "forcedReason": ""
       }
     },
-    "13": {},
-    "14": {},
+    "13": {
+      "2": {
+        "name": "陈俊峰",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "3": {
+        "name": "张芷莹",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "4": {
+        "name": "古远滕",
+        "forced": false,
+        "forcedReason": "（手动指定）"
+      },
+      "5": {
+        "name": "杨佳锐",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "6": {
+        "name": "霍俊轩",
+        "forced": false,
+        "forcedReason": "（手动指定）"
+      }
+    },
+    "14": {
+      "2": {
+        "name": "周涵意",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "3": {
+        "name": "谢晴晴",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "4": {
+        "name": "黄诗琪",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "5": {
+        "name": "郑银璇",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "6": {
+        "name": "王雪妍",
+        "forced": false,
+        "forcedReason": ""
+      }
+    },
     "15": {},
     "16": {},
     "17": {},
@@ -378,8 +430,8 @@
     "9": true,
     "10": true,
     "11": true,
-    "12": false,
-    "13": false,
+    "12": true,
+    "13": true,
     "14": false,
     "15": false,
     "16": false,
