@@ -1,7 +1,7 @@
 {
   "v": 1,
   "app": "值班排班簿",
-  "updatedAt": "2026-11-27T00:02:21.257Z",
+  "updatedAt": "2026-12-04T12:02:32.770Z",
   "groupA": [
     "陈心园",
     "范梓涵",
@@ -440,9 +440,87 @@
         "forcedReason": "（手动指定）"
       }
     },
-    "16": {},
-    "17": {},
-    "18": {}
+    "16": {
+      "2": {
+        "name": "林依楠",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "3": {
+        "name": "李菲杨",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "4": {
+        "name": "杨佳锐",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "5": {
+        "name": "张芷莹",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "6": {
+        "name": "彭乐",
+        "forced": false,
+        "forcedReason": ""
+      }
+    },
+    "17": {
+      "2": {
+        "name": "陈思皓",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "3": {
+        "name": "陈俊峰",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "4": {
+        "name": "唐翊雯",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "5": {
+        "name": "肖静怡",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "6": {
+        "name": "严汉云",
+        "forced": false,
+        "forcedReason": ""
+      }
+    },
+    "18": {
+      "2": {
+        "name": "黄方迪",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "3": {
+        "name": "陈心园",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "4": {
+        "name": "何彦",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "5": {
+        "name": "魏子欣",
+        "forced": false,
+        "forcedReason": ""
+      },
+      "6": {
+        "name": "古远滕",
+        "forced": false,
+        "forcedReason": ""
+      }
+    }
   },
   "lockState": {
     "1": true,
