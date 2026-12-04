@@ -1,7 +1,7 @@
 {
   "v": 1,
   "app": "值班排班簿",
-  "updatedAt": "2026-12-04T12:19:27.169Z",
+  "updatedAt": "2026-12-04T12:20:02.370Z",
   "groupA": [
     "陈心园",
     "范梓涵",
@@ -496,24 +496,24 @@
     },
     "18": {
       "2": {
-        "name": "魏子欣",
+        "name": "彭乐",
         "forced": false,
         "forcedReason": ""
       },
       "3": {
         "name": "陈俊峰",
         "forced": false,
-        "forcedReason": "（手动指定）"
+        "forcedReason": ""
       },
       "4": {
-        "name": "何彦",
+        "name": "张芷莹",
         "forced": false,
         "forcedReason": ""
       },
       "5": {
-        "name": "袁丽珠",
-        "forced": true,
-        "forcedReason": "同月尽量只排一次：袁丽珠 在12月已经值过班了（第14周）"
+        "name": "严汉云",
+        "forced": false,
+        "forcedReason": ""
       },
       "6": {
         "name": "古远滕",
