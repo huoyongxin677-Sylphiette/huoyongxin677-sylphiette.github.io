@@ -1,7 +1,7 @@
 {
   "v": 1,
   "app": "值班排班簿",
-  "updatedAt": "2026-12-04T12:06:21.570Z",
+  "updatedAt": "2026-12-04T12:06:27.969Z",
   "groupA": [
     "陈心园",
     "范梓涵",
@@ -496,7 +496,7 @@
     },
     "18": {
       "2": {
-        "name": "古远滕",
+        "name": "魏子欣",
         "forced": false,
         "forcedReason": ""
       },
@@ -511,12 +511,12 @@
         "forcedReason": ""
       },
       "5": {
-        "name": "魏子欣",
+        "name": "周思彤",
         "forced": false,
         "forcedReason": ""
       },
       "6": {
-        "name": "陈心园",
+        "name": "古远滕",
         "forced": false,
         "forcedReason": ""
       }
