@@ -1,7 +1,7 @@
 {
   "v": 1,
   "app": "值班排班簿",
-  "updatedAt": "2026-12-04T12:05:26.369Z",
+  "updatedAt": "2026-12-04T12:06:21.570Z",
   "groupA": [
     "陈心园",
     "范梓涵",
@@ -496,14 +496,14 @@
     },
     "18": {
       "2": {
-        "name": "黄方迪",
+        "name": "古远滕",
         "forced": false,
         "forcedReason": ""
       },
       "3": {
-        "name": "霍俊轩",
-        "forced": true,
-        "forcedReason": "楼层不重复：霍俊轩 在第2周（9.7–9.11）已经值过3楼"
+        "name": "唐翊雯",
+        "forced": false,
+        "forcedReason": ""
       },
       "4": {
         "name": "何彦",
@@ -516,7 +516,7 @@
         "forcedReason": ""
       },
       "6": {
-        "name": "古远滕",
+        "name": "陈心园",
         "forced": false,
         "forcedReason": ""
       }
