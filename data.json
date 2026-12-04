@@ -1,7 +1,7 @@
 {
   "v": 1,
   "app": "值班排班簿",
-  "updatedAt": "2026-12-04T12:20:02.370Z",
+  "updatedAt": "2026-12-04T12:20:11.170Z",
   "groupA": [
     "陈心园",
     "范梓涵",
@@ -496,17 +496,17 @@
     },
     "18": {
       "2": {
-        "name": "彭乐",
+        "name": "张芷莹",
         "forced": false,
         "forcedReason": ""
       },
       "3": {
-        "name": "陈俊峰",
+        "name": "彭乐",
         "forced": false,
         "forcedReason": ""
       },
       "4": {
-        "name": "张芷莹",
+        "name": "陈俊峰",
         "forced": false,
         "forcedReason": ""
       },
