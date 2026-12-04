@@ -1,7 +1,7 @@
 {
   "v": 1,
   "app": "值班排班簿",
-  "updatedAt": "2026-12-04T12:10:33.569Z",
+  "updatedAt": "2026-12-04T12:11:59.259Z",
   "groupA": [
     "陈心园",
     "范梓涵",
@@ -462,9 +462,9 @@
         "forcedReason": "（手动指定）"
       },
       "6": {
-        "name": "彭乐",
-        "forced": false,
-        "forcedReason": ""
+        "name": "韩钰婷",
+        "forced": true,
+        "forcedReason": "楼层不重复：韩钰婷 在第1周（8.31–9.4）已经值过6楼"
       }
     },
     "17": {
